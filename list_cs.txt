@@ -1,0 +1,24 @@
+CS 360 Introduction to the Theory of Computing
+CS 365 Models of Computation
+CS 370 Numerical Computation
+CS 371 Introduction to Computational Mathematics
+CS 442 Principles of Programming Languages
+CS 444 Compiler Construction
+CS 448 Database Systems Implementation
+CS 449 Human-Computer Interaction
+CS 450 Computer Architecture
+CS 451 Data-Intensive Distributed Computing
+CS 452 Real-time Programming
+CS 454 Distributed Systems
+CS 457 System Performance Evaluation
+CS 458 Computer Security and Privacy
+CS 462 Formal Languages and Parsing
+CS 466 Algorithm Design and Analysis
+CS 479 Neural Networks
+CS 480 Introduction to Machine Learning
+CS 484 Computational Vision
+CS 485 Statistical and Computational Foundations of Machine Learning
+CS 486 Introduction to Artificial Intelligence
+CS 487 Introduction to Symbolic Computation
+CS 488 Introduction to Computer Graphics
+CS 489 Advanced Topics in Computer Science

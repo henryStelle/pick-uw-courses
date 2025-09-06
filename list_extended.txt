@@ -1,0 +1,25 @@
+CO 331 Coding Theory
+CO 342 Introduction to Graph Theory
+CO 351 Network Flow Theory
+CO 353 Computational Discrete Optimization
+CO 367 Nonlinear Optimization
+CO 456 Introduction to Game Theory
+CO 481 Introduction to Quantum Information Processing
+CO 485 The Mathematics of Public-Key Cryptography
+CO 487 Applied Cryptography
+MSCI 343 Human-Computer Interaction
+MSCI 446 Introduction to Machine Learning
+MSCI 543 Analytics and User Experience
+MTE 544 Autonomous Mobile Robots
+MTE 546 Multi-Sensor Data Fusion
+SE 498 Advanced Topics in Software Engineering
+STAT 440 Computational Inference
+STAT 441 Statistical Learning - Classification
+STAT 442 Data Visualization
+STAT 444 Statistical Learning - Advanced Regression
+SYDE 533 Conflict Resolution
+SYDE 543 Cognitive Ergonomics
+SYDE 548 User-Centred Design Methods
+SYDE 552 Computational Neuroscience
+SYDE 556 Simulating Neurobiological Systems
+SYDE 575 Image Processing

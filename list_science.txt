@@ -1,0 +1,102 @@
+BIOL 110
+BIOL 120
+BIOL 150
+BIOL 165
+BIOL 211
+BIOL 239
+BIOL 241
+BIOL 273
+CHE 161
+CHEM 209
+CHEM 254
+CHEM 266
+CHEM 356
+CHEM 404
+EARTH 121
+EARTH 122
+EARTH 123
+EARTH 221
+EARTH 270
+EARTH 281
+ECE 231
+ECE 403
+ECE 404
+ECE 405
+ENVE 275
+ENVS 200
+NE 222
+PHYS 124
+PHYS 175
+PHYS 234
+PHYS 263
+PHYS 275
+PHYS 280
+PHYS 334
+PHYS 335
+PHYS 375
+PHYS 380
+SCI 238
+SCI 250
+# the following are from the sci elective options for new students
+AMATH 382 Computational Modelling of Cellular Systems
+BIOL 110 Biodiversity, Biomes, and Evolution
+BIOL 130 Introductory Cell Biology
+BIOL 150 Organismal and Evolutionary Ecology
+BIOL 165 Diversity of Life
+BIOL 211 Introductory Vertebrate Zoology
+BIOL 220 Introduction to Plant Structure and Function
+BIOL 239 Genetics
+BIOL 240 Fundamentals of Microbiology
+BIOL 241 Introduction to Applied Microbiology
+BIOL 273 Principles of Human Physiology 1
+BIOL 280 Introduction to Biophysics
+BIOL 365 Methods in Bioinformatics
+BIOL 373 Principles of Human Physiology 2
+BIOL 376 Cellular Neurophysiology
+BIOL 382 Computational Modelling of Cellular Systems
+BIOL 469 Genomics
+BIOL 476 Systems Neuroscience: From Neurons to Behaviour
+BIOL 489 Arctic Ecology
+CHE 161 Engineering Biology
+CHE M123 General Chemistry 2
+CHE M209 Introductory Spectroscopy and Structure
+CHE M237 Introductory Biochemistry
+CHE M254 Introductory Chemical Thermodynamics
+CHE M262 Organic Chemistry for Engineering
+CHE M266 Basic Organic Chemistry 1
+CHE M356 Introductory Quantum Mechanics
+CS 482 Computational Techniques in Biological Sequence Analysis
+EARTH 121 Introductory Earth Sciences
+EARTH 122 Introductory Environmental Sciences
+EARTH 123 Introductory Hydrology
+EARTH 221 Introductory Geochemistry
+EARTH 270 Disasters and Natural Hazards
+EARTH 281 Geological Impacts on Human Health
+ECE 231 Semiconductor Physics and Devices
+ECE 305 Introduction to Quantum Mechanics
+ECE 403 Thermal Physics
+ECE 404 Geometrical and Physical Optics
+ENVE 275 Aquatic Chemistry
+ENVS 200 Field Ecology
+NE 222 Organic Chemistry for Nanotechnology Engineers
+PHYS 122 Waves, Electricity and Magnetism
+PHYS 124 Modern Physics
+PHYS 175 Introduction to the Universe
+PHYS 233 Introduction to Quantum Mechanics
+PHYS 234 Quantum Physics 1
+PHYS 263 Classical Mechanics and Special Relativity
+PHYS 275 Planets
+PHYS 280 Introduction to Biophysics
+PHYS 334 Quantum Physics 2
+PHYS 335 Condensed Matter Physics
+PHYS 375 Stars
+PHYS 380 Molecular and Cellular Biophysics
+PHYS 468 Introduction to the Implementation of Quantum Information Processing
+PSYCH 207 Cognitive Processes
+PSYCH 261 Physiological Psychology
+PSYCH 306 Perception
+PSYCH 307 Human Neuropsychology
+SCI 200 Energy Its Development, Use, and Issues
+SCI 201 Global Warming and Climate Change
+SCI 238 Introductory Astronomy
+SCI 250 Environmental Geology

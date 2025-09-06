@@ -1,0 +1,20 @@
+ECE 313 Digital Signal Processing
+ECE 320 Computer Architecture
+ECE 327 Digital Hardware Systems
+ECE 340 Electronic Circuits 2
+ECE 409 Cryptography and System Security
+ECE 416 Advanced Topics in Networking
+ECE 417 Image Processing
+ECE 423 Embedded Computer Systems
+ECE 454 Distributed Computing
+ECE 455 Embedded Software
+ECE 457A Cooperative and Adaptive Algorithms
+ECE 457B Fundamentals of Computational Intelligence
+ECE 457C Reinforcement Learning
+ECE 458 Computer Security
+ECE 459 Programming for Performance
+ECE 481 Digital Control Systems
+ECE 486 Robot Dynamics and Control
+ECE 488 Multivariable Control Systems
+ECE 493 Special Topics in Electrical and Computer Engineering
+ECE 495 Autonomous Vehicles
